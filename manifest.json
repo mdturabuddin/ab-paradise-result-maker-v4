@@ -4,7 +4,7 @@
   "start_url": "./AB_Paradise_Result_Maker_v4.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
+  
   "background_color": "#ffffff",
   "theme_color": "#1e3a8a",
   "icons": [
