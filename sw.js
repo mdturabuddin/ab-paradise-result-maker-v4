@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'ab-paradise-result-maker-';
-const CACHE_NAME = 'ab-paradise-result-maker-v4';
+const CACHE_NAME = 'ab-paradise-result-maker-v4-1';;
 const APP_SHELL_RELATIVE_PATH = 'AB_Paradise_Result_Maker_v4.html';
 
 const STATIC_ASSET_RELATIVE_PATHS = [
